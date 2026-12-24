@@ -1,0 +1,64 @@
+{
+  "maxShortsPerStream": 8,
+  "shortTargets": ["youtube", "tiktok"],
+  "slotTimes": ["12:00", "18:00"],
+  "slotTimeZone": "UTC",
+  "retryDelaysMinutes": [15, 60, 240],
+
+  "ai": {
+    "cli": "claude",
+    "cliPath": "",
+    "model": "claude-opus-5-5",
+    "effort": "high"
+  },
+
+  "copy": {
+    "engine": "bare",
+    "command": "",
+    "timeoutSeconds": 1500,
+    "humanizer": "",
+    "voicePath": "",
+    "hookGuidePath": "guides/hooks.md"
+  },
+
+  "queue": {
+    "kind": "local",
+    "path": "",
+    "url": ""
+  },
+
+  "theme": "",
+
+  "hardWordsPath": "${SHORTS_DIR}/wordlists/hard-words.txt",
+  "flaggedWordsPath": "${SHORTS_DIR}/wordlists/flagged-words.txt",
+  "hashtagLibraryPath": "${SHORTS_DIR}/hashtag-library.json",
+
+  "dataDir": "",
+  "mediaRoot": "",
+
+  "effects": {
+    "enabled": false,
+    "packDir": "",
+    "emojiDir": "${SHORTS_DIR}/emoji",
+    "whisperModel": "large-v3-turbo"
+  },
+
+  "recordings": {
+    "baseUrl": "",
+    "notBefore": "2026-01-01T00:00:00Z",
+    "quietSeconds": 900,
+    "unreachableAlertHours": 20
+  },
+
+  "replayCleanup": {
+    "enabled": false,
+    "playlistId": "",
+    "categoryId": "28",
+    "thumbnailRoot": ""
+  },
+
+  "youtubeShorts": {
+    "playlistId": "",
+    "tags": []
+  }
+}

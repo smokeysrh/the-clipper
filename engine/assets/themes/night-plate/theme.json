@@ -1,0 +1,28 @@
+{
+  "id": "night-plate",
+  "name": "Night Plate",
+  "description": "Chalk words on a night-indigo plate, the spoken word on a marigold pill. An example theme: copy this folder to make your own.",
+  "preview_colors": {"primary": "#F2F3F1", "highlight": "#FBA102"},
+  "seam_color": "#110F2E",
+  "inset_border_color": "#FBA102",
+  "caption": {
+    "font_name": "Shorts Sans Caption",
+    "font_size": 118,
+    "max_words_per_line": 2,
+    "primary_color": "#F2F3F1",
+    "highlight_color": "#0E0E12",
+    "outline_width": 0,
+    "shadow_color": "#0E0E12",
+    "shadow_opacity": 0.4,
+    "shadow_blur": 14,
+    "shadow_offset": 8,
+    "shadow_spread": 0,
+    "line_box_color": "#110F2E",
+    "line_box_opacity": 0.8,
+    "line_box_padding": 26,
+    "highlight_box_color": "#FBA102",
+    "highlight_box_padding": 14,
+    "anchor_y": 1380,
+    "top_limit": 0.45
+  }
+}

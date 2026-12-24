@@ -1,0 +1,9 @@
+{
+  "name": "default",
+  "description": "Neutral look: white hook-card bars with near-black text, no logo, the engine's Pop caption preset.",
+  "license": "MIT (this repository). The font Anton ships with the engine under the SIL Open Font License.",
+  "colors": {"accent": "#FFFFFF", "ink": "#111111"},
+  "font": "Anton-Regular.ttf",
+  "logo": "",
+  "captionPreset": "pop"
+}

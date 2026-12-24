@@ -1,0 +1,9 @@
+{
+  "name": "night-plate",
+  "description": "Example look: marigold hook-card bars with ink text, the Shorts Sans face, and the engine's Night Plate captions (chalk words on a night-blue plate, the spoken word on a marigold pill). No logo: add your own with the logo key.",
+  "license": "MIT (this repository). The font Shorts Sans is Hubot Sans, renamed as its licence requires, under the SIL Open Font License 1.1: see ShortsSans-OFL.txt in this folder.",
+  "colors": {"accent": "#FBA102", "ink": "#0E0E12"},
+  "font": "ShortsSans-Card.ttf",
+  "logo": "",
+  "captionPreset": "night-plate"
+}

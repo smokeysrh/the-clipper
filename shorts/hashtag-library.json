@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "source": "Example library: replace the clip types, their one-line descriptions and their tags with your own. The job checks on load: tagsPerShort distinct CamelCase tags in every set (a leading # each), no platform tag, businessTag leading exactly one set and anchor leading none. Lead tag first (YouTube shows the first three tags above the title). YouTube's line is the set itself; TikTok's starts with the same set in the same order, then up to 2 more tags from these sets (never businessTag). The set that holds businessTag is the business clip type; the alsoBusiness lists are derived in code (businessTag, anchor, the type's lead tag) and never stored here.",
+  "tagsPerShort": 3,
+  "anchor": "#BuildInPublic",
+  "businessTag": "#StartupLife",
+  "types": {
+    "build-the-business": {
+      "about": "Building the business live on stream: planning, setting up tools, shipping.",
+      "tags": ["#StartupLife", "#BuildInPublic", "#AIAutomation"]
+    },
+    "coding": {
+      "about": "Coding and debugging clips.",
+      "tags": ["#AICoding", "#Debugging", "#BuildInPublic"]
+    },
+    "agents": {
+      "about": "The AI agents doing things on their own.",
+      "tags": ["#AIAgents", "#AgenticAI", "#BuildInPublic"]
+    },
+    "fail-then-fix": {
+      "about": "Something breaks, then gets fixed.",
+      "tags": ["#Debugging", "#AIFails", "#BuildInPublic"]
+    },
+    "funny": {
+      "about": "Funny moments and banter.",
+      "tags": ["#AIHumor", "#TechHumor", "#BuildInPublic"]
+    },
+    "earned-motivation": {
+      "about": "Earned motivational talk (not quote cards).",
+      "tags": ["#Mindset", "#Perseverance", "#BuildInPublic"]
+    }
+  },
+  "platformTags": ["#Shorts", "#YouTubeShorts", "#ShortsFeed", "#Reels", "#InstaReels", "#TikTok", "#FYP", "#ForYou",
+                   "#ForYouPage", "#Viral", "#Trending", "#Explore", "#Subscribe"]
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "note": "Fixed emoji set for the Shorts pop-ins (a design note). The copy call may pick only from these. Add or swap a PNG (192 x 192, RGBA) and its line here; no code change. Source and licence: THIRD_PARTY.md.",
+  "emoji": [
+    {"emoji": "😂", "name": "laughing", "file": "1f602.png", "feel": "funny"},
+    {"emoji": "🤣", "name": "rolling-on-the-floor", "file": "1f923.png", "feel": "very funny"},
+    {"emoji": "💀", "name": "skull", "file": "1f480.png", "feel": "dead from laughing, or a hard fail"},
+    {"emoji": "😬", "name": "grimace", "file": "1f62c.png", "feel": "awkward"},
+    {"emoji": "😳", "name": "flushed", "file": "1f633.png", "feel": "caught out, embarrassed"},
+    {"emoji": "😅", "name": "nervous-laugh", "file": "1f605.png", "feel": "close call"},
+    {"emoji": "🤦", "name": "facepalm", "file": "1f926.png", "feel": "a dumb mistake"},
+    {"emoji": "🙃", "name": "upside-down", "file": "1f643.png", "feel": "dry or sarcastic"},
+    {"emoji": "😭", "name": "crying", "file": "1f62d.png", "feel": "crying laughing, or a sad fail"},
+    {"emoji": "😮", "name": "surprised", "file": "1f62e.png", "feel": "surprise"},
+    {"emoji": "🤯", "name": "mind-blown", "file": "1f92f.png", "feel": "big reveal"},
+    {"emoji": "👀", "name": "eyes", "file": "1f440.png", "feel": "look at that"},
+    {"emoji": "🤔", "name": "thinking", "file": "1f914.png", "feel": "a puzzle"},
+    {"emoji": "🔥", "name": "fire", "file": "1f525.png", "feel": "hype"},
+    {"emoji": "💥", "name": "collision", "file": "1f4a5.png", "feel": "impact, a blow-up"},
+    {"emoji": "🚀", "name": "rocket", "file": "1f680.png", "feel": "launch, it works"},
+    {"emoji": "🎉", "name": "party-popper", "file": "1f389.png", "feel": "celebration"},
+    {"emoji": "👏", "name": "clapping", "file": "1f44f.png", "feel": "applause"},
+    {"emoji": "🙌", "name": "raised-hands", "file": "1f64c.png", "feel": "a win"},
+    {"emoji": "💪", "name": "flexed-biceps", "file": "1f4aa.png", "feel": "strength, building anyway"},
+    {"emoji": "💯", "name": "hundred", "file": "1f4af.png", "feel": "emphasis"},
+    {"emoji": "✅", "name": "check", "file": "2705.png", "feel": "it works"},
+    {"emoji": "❌", "name": "cross", "file": "274c.png", "feel": "it failed"}
+  ]
+}

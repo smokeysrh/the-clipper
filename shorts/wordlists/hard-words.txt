@@ -1,0 +1,23 @@
+# Example list of hard swear words, one lowercase word per line (blank lines and lines starting with # are ignored).
+# A listed word is masked (every vowel becomes *) in titles and captions, starred out of the burned word captions, and
+# covered in the audio by a bleep or a silent cut. Whole words only, case-insensitive; an apostrophe splits a word, so
+# fuckin' and shit's match. Edit it to your taste: this is a starting point, not a standard.
+asshole
+assholes
+bitch
+bullshit
+cunt
+dickhead
+dumbass
+fuck
+fucked
+fucker
+fuckin
+fucking
+fucks
+motherfucker
+motherfucking
+shit
+shithead
+shits
+shitty

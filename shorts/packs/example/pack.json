@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "license": "MIT (this repository): synthesised by packs/make_example_pack.py, no recording or third-party sample",
+  "source": "packs/make_example_pack.py",
+  "effects": [
+    {
+      "name": "bleep",
+      "file": "bleep.wav",
+      "duration": 0.8,
+      "tone": "neutral",
+      "use": "bleep",
+      "lufs": null,
+      "license": "MIT (this repository): synthesised by packs/make_example_pack.py, no recording or third-party sample"
+    },
+    {
+      "name": "ding",
+      "file": "ding.wav",
+      "duration": 1.2,
+      "tone": "neutral",
+      "use": "effect",
+      "lufs": null,
+      "license": "MIT (this repository): synthesised by packs/make_example_pack.py, no recording or third-party sample"
+    },
+    {
+      "name": "whoosh",
+      "file": "whoosh.wav",
+      "duration": 0.7,
+      "tone": "neutral",
+      "use": "effect",
+      "lufs": null,
+      "license": "MIT (this repository): synthesised by packs/make_example_pack.py, no recording or third-party sample"
+    },
+    {
+      "name": "pop",
+      "file": "pop.wav",
+      "duration": 0.18,
+      "tone": "funny",
+      "use": "effect",
+      "lufs": null,
+      "license": "MIT (this repository): synthesised by packs/make_example_pack.py, no recording or third-party sample"
+    }
+  ]
+}

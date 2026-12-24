@@ -1,0 +1,400 @@
+{
+ "cutPoints": {
+  "planned": [
+   1600,
+   2150
+  ],
+  "refined": [
+   420,
+   2380
+  ]
+ },
+ "picker": {
+  "keeps_ms": [],
+  "kind": null,
+  "laugh_end_source_ms": null,
+  "opening": null,
+  "payoff_ms": 7300,
+  "payoff_source_ms": 39900,
+  "payoff_text": null,
+  "resolves_source_ms": null,
+  "skip_source_ms": [
+   [
+    9050,
+    29900
+   ]
+  ],
+  "speed": 1.0,
+  "window_start_source_ms": 0
+ },
+ "renderRequest": {
+  "apply_padding": true,
+  "aspect_ratio": "9:16",
+  "banner_channel_url": null,
+  "banner_platform": null,
+  "caption_mask_words": [],
+  "caption_style": null,
+  "card_safe_seconds": 0.0,
+  "chapters": [],
+  "director": false,
+  "emphasis_words": [],
+  "end_time_ms": 40050,
+  "focus_beats_ms": [
+   [
+    900,
+    40050,
+    "face"
+   ]
+  ],
+  "include_audio": true,
+  "include_captions": true,
+  "layout_style": "auto",
+  "longform": false,
+  "max_pause_ms": null,
+  "moment_kind": null,
+  "pacing": "tight",
+  "payoff_ms": 39900,
+  "protected_ranges_ms": [
+   [
+    40000,
+    42000
+   ]
+  ],
+  "shot_styles": true,
+  "skip_ranges_ms": [
+   [
+    9050,
+    29900
+   ]
+  ],
+  "source_height": 1080,
+  "source_width": 1920,
+  "start_time_ms": 900,
+  "title_text": "Joined",
+  "transcript_segments": [
+   {
+    "audio_events": [],
+    "end_time_ms": 4900,
+    "speaker_label": null,
+    "start_time_ms": 1000,
+    "text": "w1_0 w1_1 w1_2 w1_3 w1_4 w1_5 w1_6 w1_7",
+    "words": [
+     {
+      "end_time_ms": 1400,
+      "start_time_ms": 1000,
+      "word": "w1_0"
+     },
+     {
+      "end_time_ms": 1900,
+      "start_time_ms": 1500,
+      "word": "w1_1"
+     },
+     {
+      "end_time_ms": 2400,
+      "start_time_ms": 2000,
+      "word": "w1_2"
+     },
+     {
+      "end_time_ms": 2900,
+      "start_time_ms": 2500,
+      "word": "w1_3"
+     },
+     {
+      "end_time_ms": 3400,
+      "start_time_ms": 3000,
+      "word": "w1_4"
+     },
+     {
+      "end_time_ms": 3900,
+      "start_time_ms": 3500,
+      "word": "w1_5"
+     },
+     {
+      "end_time_ms": 4400,
+      "start_time_ms": 4000,
+      "word": "w1_6"
+     },
+     {
+      "end_time_ms": 4900,
+      "start_time_ms": 4500,
+      "word": "w1_7"
+     }
+    ]
+   },
+   {
+    "audio_events": [],
+    "end_time_ms": 8900,
+    "speaker_label": null,
+    "start_time_ms": 5000,
+    "text": "w1_8 w1_9 w1_10 w1_11 w1_12 w1_13 w1_14 w1_15",
+    "words": [
+     {
+      "end_time_ms": 5400,
+      "start_time_ms": 5000,
+      "word": "w1_8"
+     },
+     {
+      "end_time_ms": 5900,
+      "start_time_ms": 5500,
+      "word": "w1_9"
+     },
+     {
+      "end_time_ms": 6400,
+      "start_time_ms": 6000,
+      "word": "w1_10"
+     },
+     {
+      "end_time_ms": 6900,
+      "start_time_ms": 6500,
+      "word": "w1_11"
+     },
+     {
+      "end_time_ms": 7400,
+      "start_time_ms": 7000,
+      "word": "w1_12"
+     },
+     {
+      "end_time_ms": 7900,
+      "start_time_ms": 7500,
+      "word": "w1_13"
+     },
+     {
+      "end_time_ms": 8400,
+      "start_time_ms": 8000,
+      "word": "w1_14"
+     },
+     {
+      "end_time_ms": 8900,
+      "start_time_ms": 8500,
+      "word": "w1_15"
+     }
+    ]
+   },
+   {
+    "audio_events": [],
+    "end_time_ms": 33900,
+    "speaker_label": null,
+    "start_time_ms": 30000,
+    "text": "w30_0 w30_1 w30_2 w30_3 w30_4 w30_5 w30_6 w30_7",
+    "words": [
+     {
+      "end_time_ms": 30400,
+      "start_time_ms": 30000,
+      "word": "w30_0"
+     },
+     {
+      "end_time_ms": 30900,
+      "start_time_ms": 30500,
+      "word": "w30_1"
+     },
+     {
+      "end_time_ms": 31400,
+      "start_time_ms": 31000,
+      "word": "w30_2"
+     },
+     {
+      "end_time_ms": 31900,
+      "start_time_ms": 31500,
+      "word": "w30_3"
+     },
+     {
+      "end_time_ms": 32400,
+      "start_time_ms": 32000,
+      "word": "w30_4"
+     },
+     {
+      "end_time_ms": 32900,
+      "start_time_ms": 32500,
+      "word": "w30_5"
+     },
+     {
+      "end_time_ms": 33400,
+      "start_time_ms": 33000,
+      "word": "w30_6"
+     },
+     {
+      "end_time_ms": 33900,
+      "start_time_ms": 33500,
+      "word": "w30_7"
+     }
+    ]
+   },
+   {
+    "audio_events": [],
+    "end_time_ms": 37900,
+    "speaker_label": null,
+    "start_time_ms": 34000,
+    "text": "w30_8 w30_9 w30_10 w30_11 w30_12 w30_13 w30_14 w30_15",
+    "words": [
+     {
+      "end_time_ms": 34400,
+      "start_time_ms": 34000,
+      "word": "w30_8"
+     },
+     {
+      "end_time_ms": 34900,
+      "start_time_ms": 34500,
+      "word": "w30_9"
+     },
+     {
+      "end_time_ms": 35400,
+      "start_time_ms": 35000,
+      "word": "w30_10"
+     },
+     {
+      "end_time_ms": 35900,
+      "start_time_ms": 35500,
+      "word": "w30_11"
+     },
+     {
+      "end_time_ms": 36400,
+      "start_time_ms": 36000,
+      "word": "w30_12"
+     },
+     {
+      "end_time_ms": 36900,
+      "start_time_ms": 36500,
+      "word": "w30_13"
+     },
+     {
+      "end_time_ms": 37400,
+      "start_time_ms": 37000,
+      "word": "w30_14"
+     },
+     {
+      "end_time_ms": 37900,
+      "start_time_ms": 37500,
+      "word": "w30_15"
+     }
+    ]
+   },
+   {
+    "audio_events": [],
+    "end_time_ms": 61900,
+    "speaker_label": null,
+    "start_time_ms": 38000,
+    "text": "w30_16 w30_17 w30_18 w30_19 w60_0 w60_1 w60_2 w60_3",
+    "words": [
+     {
+      "end_time_ms": 38400,
+      "start_time_ms": 38000,
+      "word": "w30_16"
+     },
+     {
+      "end_time_ms": 38900,
+      "start_time_ms": 38500,
+      "word": "w30_17"
+     },
+     {
+      "end_time_ms": 39400,
+      "start_time_ms": 39000,
+      "word": "w30_18"
+     },
+     {
+      "end_time_ms": 39900,
+      "start_time_ms": 39500,
+      "word": "w30_19"
+     },
+     {
+      "end_time_ms": 60400,
+      "start_time_ms": 60000,
+      "word": "w60_0"
+     },
+     {
+      "end_time_ms": 60900,
+      "start_time_ms": 60500,
+      "word": "w60_1"
+     },
+     {
+      "end_time_ms": 61400,
+      "start_time_ms": 61000,
+      "word": "w60_2"
+     },
+     {
+      "end_time_ms": 61900,
+      "start_time_ms": 61500,
+      "word": "w60_3"
+     }
+    ]
+   }
+  ],
+  "video_speed": 1.0
+ },
+ "renders": {
+  "ellipsis": {
+   "dialogue": [
+    "Dialogue: 0,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}LET'S \\h{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}SUCCEED",
+    "Dialogue: 1,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}LET'S \\h{\\1a&HFF&\\3a&HFF&\\4a&H99&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}SUCCEED",
+    "Dialogue: 3,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}LET'S \\h{\\alpha&HFF&\\bord0\\shad0}SUCCEED",
+    "Dialogue: 4,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\bord0\\1c&H00120E0E}LET'S \\h{\\alpha&H00&\\bord0\\3c&H00000000\\1c&H00F1F3F2}SUCCEED",
+    "Dialogue: 0,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}LET'S \\h{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}SUCCEED",
+    "Dialogue: 1,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\1a&HFF&\\3a&HFF&\\4a&H99&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}LET'S \\h{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}SUCCEED",
+    "Dialogue: 3,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\alpha&HFF&\\bord0\\shad0}LET'S \\h{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}SUCCEED",
+    "Dialogue: 4,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\alpha&H00&\\bord0\\3c&H00000000\\1c&H00F1F3F2}LET'S \\h{\\alpha&H00&\\bord0\\1c&H00120E0E}SUCCEED",
+    "Dialogue: 0,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}TOGETHER…",
+    "Dialogue: 1,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}TOGETHER…",
+    "Dialogue: 3,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}TOGETHER…",
+    "Dialogue: 4,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\bord0\\1c&H00120E0E}TOGETHER…"
+   ],
+   "durationMs": 1450,
+   "keepsMs": [
+    [
+     0,
+     1450
+    ]
+   ],
+   "removedMs": 0,
+   "windowStartMs": 850
+  },
+  "quoted": {
+   "dialogue": [
+    "Dialogue: 0,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}LET'S \\h{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}SUCCEED",
+    "Dialogue: 1,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}LET'S \\h{\\1a&HFF&\\3a&HFF&\\4a&H99&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}SUCCEED",
+    "Dialogue: 3,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}LET'S \\h{\\alpha&HFF&\\bord0\\shad0}SUCCEED",
+    "Dialogue: 4,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\bord0\\1c&H00120E0E}LET'S \\h{\\alpha&H00&\\bord0\\3c&H00000000\\1c&H00F1F3F2}SUCCEED",
+    "Dialogue: 0,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}LET'S \\h{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}SUCCEED",
+    "Dialogue: 1,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\1a&HFF&\\3a&HFF&\\4a&H99&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}LET'S \\h{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}SUCCEED",
+    "Dialogue: 3,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\alpha&HFF&\\bord0\\shad0}LET'S \\h{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}SUCCEED",
+    "Dialogue: 4,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\alpha&H00&\\bord0\\3c&H00000000\\1c&H00F1F3F2}LET'S \\h{\\alpha&H00&\\bord0\\1c&H00120E0E}SUCCEED",
+    "Dialogue: 0,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}\"TOGETHER.\"",
+    "Dialogue: 1,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}\"TOGETHER.\"",
+    "Dialogue: 3,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}\"TOGETHER.\"",
+    "Dialogue: 4,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\bord0\\1c&H00120E0E}\"TOGETHER.\""
+   ],
+   "durationMs": 1450,
+   "keepsMs": [
+    [
+     0,
+     1450
+    ]
+   ],
+   "removedMs": 0,
+   "windowStartMs": 850
+  },
+  "unpunctuated": {
+   "dialogue": [
+    "Dialogue: 0,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}LET'S \\h{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}SUCCEED",
+    "Dialogue: 1,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}LET'S \\h{\\1a&HFF&\\3a&HFF&\\4a&H99&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}SUCCEED",
+    "Dialogue: 3,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}LET'S \\h{\\alpha&HFF&\\bord0\\shad0}SUCCEED",
+    "Dialogue: 4,0:00:00.15,0:00:00.50,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\bord0\\1c&H00120E0E}LET'S \\h{\\alpha&H00&\\bord0\\3c&H00000000\\1c&H00F1F3F2}SUCCEED",
+    "Dialogue: 0,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}LET'S \\h{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}SUCCEED",
+    "Dialogue: 1,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\1a&HFF&\\3a&HFF&\\4a&H99&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}LET'S \\h{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}SUCCEED",
+    "Dialogue: 3,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\alpha&HFF&\\bord0\\shad0}LET'S \\h{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}SUCCEED",
+    "Dialogue: 4,0:00:00.50,0:00:00.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{}{\\alpha&H00&\\bord0\\3c&H00000000\\1c&H00F1F3F2}LET'S \\h{\\alpha&H00&\\bord0\\1c&H00120E0E}SUCCEED",
+    "Dialogue: 0,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&H33&\\3c&H002E0F11\\bord26\\shad0\\blur1}TOGETHER",
+    "Dialogue: 1,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\1a&HFF&\\3a&HFF&\\4a&HCC&\\4c&H00120E0E\\bord0\\xshad0\\yshad8\\blur14}TOGETHER",
+    "Dialogue: 3,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\1c&H0002A1FB\\3c&H0002A1FB\\shad0\\blur0.8\\bord7\\t(0,80,\\bord14)}TOGETHER",
+    "Dialogue: 4,0:00:00.85,0:00:01.85,Default,,0,0,0,,{\\an5\\pos(540,1380)}{\\fscx82\\fscy82\\t(0,90,\\fscx106\\fscy106)\\t(90,170,\\fscx100\\fscy100)}{\\alpha&H00&\\bord0\\1c&H00120E0E}TOGETHER"
+   ],
+   "durationMs": 1450,
+   "keepsMs": [
+    [
+     0,
+     1450
+    ]
+   ],
+   "removedMs": 0,
+   "windowStartMs": 850
+  }
+ }
+}

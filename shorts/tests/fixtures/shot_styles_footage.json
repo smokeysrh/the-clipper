@@ -1,0 +1,15 @@
+{
+  "source": "footage_shots as the engine's shot styles reported them for the stand-in stream render: STACK, INSET, CUT camera, INSET, CUT screen. Stand-in source, real engine geometry; field names as in $SHORTS_ENGINE_DIR/docs/shot-styles.md.",
+  "footage_shots": [
+    {"start_ms": 0, "end_ms": 5000, "layout": "screen_cam", "footage_top": 300, "footage_bottom": 1330, "shot_style": "stack",
+     "panels": [[0, 300, 1080, 540], [0, 840, 1080, 490]], "inset": null, "faces": [[414, 894, 666, 1185]]},
+    {"start_ms": 5000, "end_ms": 9000, "layout": "screen_cam", "footage_top": 300, "footage_bottom": 1330, "shot_style": "inset",
+     "panels": [[0, 300, 1080, 1030], [40, 900, 400, 400]], "inset": [34, 894, 412, 412], "faces": [[159, 971, 324, 1161]]},
+    {"start_ms": 9000, "end_ms": 14000, "layout": "screen_cam", "footage_top": 640, "footage_bottom": 1320, "shot_style": "cut_camera",
+     "panels": [[0, 640, 1080, 680]], "inset": null, "faces": [[384, 761, 707, 1134]]},
+    {"start_ms": 14000, "end_ms": 18000, "layout": "screen_cam", "footage_top": 300, "footage_bottom": 1330, "shot_style": "inset",
+     "panels": [[0, 300, 1080, 1030], [40, 900, 400, 400]], "inset": [34, 894, 412, 412], "faces": [[147, 971, 336, 1190]]},
+    {"start_ms": 18000, "end_ms": 24000, "layout": "screen_cam", "footage_top": 640, "footage_bottom": 1320, "shot_style": "cut_screen",
+     "panels": [[0, 640, 1080, 680]], "inset": null, "faces": []}
+  ]
+}

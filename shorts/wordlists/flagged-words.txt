@@ -1,0 +1,15 @@
+# Example list of words and phrases that platforms are known to suppress, one per line (blank lines and lines starting
+# with # are ignored). Unlike a hard word, a listed word is never written in a title or caption at all, masked or not
+# (the writer is told to write around it), and it is covered in full in the audio. A line of several words is a phrase;
+# a hyphen, a space or an apostrophe between its words are the same. Replace these with what your platforms flag.
+suicide
+suicides
+suicidal
+self-harm
+self harm
+selfharm
+self-harming
+self harming
+self-injury
+self injury
+hatemyself
