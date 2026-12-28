@@ -51,7 +51,7 @@
     "undici": "^6.28.1"
   },
   "devDependencies": {
-    "@electron-toolkit/eslint-config-ts": "^3.0.0",
+    "@electron-toolkit/eslint-config-ts": "^4.0.0",
     "@types/node": "^22.10.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.3.0",
